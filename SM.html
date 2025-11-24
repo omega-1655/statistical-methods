@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CAC305 Exam Master | Statistical Methods</title>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg: #f8fafc;
+            --card-bg: #ffffff;
+            --text: #1e293b;
+            --danger: #ef4444; /* Priority 1 */
+            --warning: #f59e0b; /* Priority 2 */
+            --success: #10b981; /* Priority 3 */
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+            color: white;
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+
+        header h1 { margin: 0; font-size: 2.5rem; }
+        header p { margin: 10px 0 0; opacity: 0.9; font-size: 1.1rem; }
+
+        /* Controls */
+        .controls {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            padding: 20px;
+            background: white;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.2s;
+            background: #e2e8f0;
+            color: #64748b;
+        }
+
+        button.active, button:hover {
+            background: var(--primary);
+            color: white;
+        }
+
+        /* Main Grid */
+        .container {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 20px;
+        }
+
+        /* Card Styling */
+        .card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border-left: 5px solid gray;
+            transition: transform 0.2s;
+        }
+
+        .card:hover { transform: translateY(-3px); }
+
+        /* Priority Colors */
+        .p1 { border-left-color: var(--danger); }
+        .p2 { border-left-color: var(--warning); }
+        .p3 { border-left-color: var(--success); }
+
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: start;
+            margin-bottom: 15px;
+        }
+
+        .title { font-weight: 700; font-size: 1.2rem; display: block; }
+        .subtitle { font-size: 0.85rem; color: #64748b; }
+
+        /* Badges */
+        .badges { display: flex; gap: 5px; flex-wrap: wrap; margin-bottom: 15px; }
+        .badge {
+            font-size: 0.75rem;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-weight: 700;
+        }
+        .b-marks { background: #dbeafe; color: #1e40af; }
+        .b-freq { background: #fae8ff; color: #86198f; }
+        .b-p1 { background: #fee2e2; color: #991b1b; }
+
+        /* Question Text */
+        .q-text {
+            background: #f1f5f9;
+            padding: 15px;
+            border-radius: 8px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9rem;
+            margin-bottom: 10px;
+        }
+
+        .source {
+            font-size: 0.75rem;
+            color: #94a3b8;
+            font-style: italic;
+            text-align: right;
+        }
+
+        /* Math rendering fix */
+        .math { font-style: italic; font-weight: bold; }
+
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Statistical Methods (CAC305)</h1>
+    <p>Exam Strategy & Question Bank • Max Marks: 100</p>
+</header>
+
+<div class="controls">
+    <button class="active" onclick="filterCards('all')">All Questions</button>
+    <button onclick="filterCards('p1')">🔥 Priority 1 (Guaranteed)</button>
+    <button onclick="filterCards('p2')">⚡ Priority 2 (Frequent)</button>
+    <button onclick="filterCards('p3')">📚 Priority 3 (Theory)</button>
+</div>
+
+<div class="container" id="cardGrid">
+
+    <div class="card p1" data-category="p1">
+        <div class="card-header">
+            <div>
+                <span class="title">Sampling Distribution</span>
+                <span class="subtitle">Module: Sampling Theory</span>
+            </div>
+        </div>
+        <div class="badges">
+            <span class="badge b-p1">PRIORITY 1</span>
+            <span class="badge b-marks">10 MARKS</span>
+            <span class="badge b-freq">100% FREQUENCY</span>
+        </div>
+        <div class="q-text">
+            A population consists of five numbers 2, 3, 6, 8, 11. Consider all possible distinct samples of size two with replacement.<br><br>
+            Find:<br>
+            i) Population mean & SD<br>
+            ii) The sampling distribution of means<br>
+            iii) The mean & SD of sampling distribution of means<br>
+            iv) Verify relations.
+        </div>
+        [span_0](start_span)[span_1](start_span)[span_2](start_span)<div class="source">Source:[span_0](end_span)[span_1](end_span)[span_2](end_span)</div>
+    </div>
+
+    <div class="card p1" data-category="p1">
+        <div class="card-header">
+            <div>
+                <span class="title">PCA (Principal Component Analysis)</span>
+                <span class="subtitle">Module: Linear Algebra</span>
+            </div>
+        </div>
+        <div class="badges">
+            <span class="badge b-p1">PRIORITY 1</span>
+            <span class="badge b-marks">10 MARKS</span>
+            <span class="badge b-freq">100% FREQUENCY</span>
+        </div>
+        <div class="q-text">
+            Find PCA to transform 2D data space to 1D data space for the given matrix A:<br>
+            A = [ [0, 1], [-2, -3] ]<br><br>
+            <em>(Alternative: Find Covariance Matrix)</em>
+        </div>
+        [span_3](start_span)[span_4](start_span)[span_5](start_span)[span_6](start_span)[span_7](start_span)<div class="source">Source:[span_3](end_span)[span_4](end_span)[span_5](end_span)[span_6](end_span)[span_7](end_span)</div>
+    </div>
+
+    <div class="card p1" data-category="p1">
+        <div class="card-header">
+            <div>
+                <span class="title">ANOVA (One-Way)</span>
+                <span class="subtitle">Module: Hypothesis Testing</span>
+            </div>
+        </div>
+        <div class="badges">
+            <span class="badge b-p1">PRIORITY 1</span>
+            <span class="badge b-marks">5 MARKS</span>
+            <span class="badge b-freq">100% FREQUENCY</span>
+        </div>
+        <div class="q-text">
+            The following table gives the yields on 15 sample fields under three varieties of seeds (A, B, C).<br>
+            Test at 5% LOS whether the average yields of land under different varieties show significant differences.<br>
+            (See full table in paper).
+        </div>
+        [span_8](start_span)[span_9](start_span)[span_10](start_span)[span_11](start_span)<div class="source">Source:[span_8](end_span)[span_9](end_span)[span_10](end_span)[span_11](end_span)</div>
+    </div>
+
+    <div class="card p1" data-category="p1">
+        <div class="card-header">
+            <div>
+                <span class="title">Median Sign Test</span>
+                <span class="subtitle">Module: Non-Parametric Tests</span>
+            </div>
+        </div>
+        <div class="badges">
+            <span class="badge b-p1">PRIORITY 1</span>
+            <span class="badge b-marks">5 MARKS</span>
+            <span class="badge b-freq">HIGH FREQUENCY</span>
+        </div>
+        <div class="q-text">
+            The following data (in tons) are the amounts of Sulfur oxides emitted by a large industrial plant in 40 days.<br>
+            Use the Median Sign Test to test the null hypothesis η=22 at 1% LOS.
+        </div>
+        [span_12](start_span)[span_13](start_span)[span_14](start_span)[span_15](start_span)[span_16](start_span)<div class="source">Source:[span_12](end_span)[span_13](end_span)[span_14](end_span)[span_15](end_span)[span_16](end_span)</div>
+    </div>
+
+    <div class="card p2" data-category="p2">
+        <div class="card-header">
+            <div>
+                <span class="title">Spearman's Rank Correlation</span>
+                <span class="subtitle">Module: Correlation</span>
+            </div>
+        </div>
+        <div class="badges">
+            <span class="badge b-marks">5 MARKS</span>
+            <span class="badge b-freq">VERY HIGH FREQUENCY</span>
+        </div>
+        <div class="q-text">
+            Compute Spearman's rank correlation coefficient from the following data:<br>
+            X: 85 74 85 50 65 78 74 60 74 90<br>
+            Y: 78 91 78 58 60 72 80 55 68 70
+        </div>
+        [span_17](start_span)[span_18](start_span)[span_19](start_span)[span_20](start_span)<div class="source">Source:[span_17](end_span)[span_18](end_span)[span_19](end_span)[span_20](end_span)</div>
+    </div>
+
+    <div class="card p2" data-category="p2">
+        <div class="card-header">
+            <div>
+                <span class="title">Confidence Intervals</span>
+                <span class="subtitle">Module: Estimation</span>
+            </div>
+        </div>
+        <div class="badges">
+            <span class="badge b-marks">5 MARKS</span>
+            <span class="badge b-freq">HIGH FREQUENCY</span>
+        </div>
+        <div class="q-text">
+            A random sample of 700 units from a large consignment showed that 200 were damaged.<br>
+            Find (i) 95% and (ii) 99% confidence limits for the proportion of damaged units in the consignment.
+        </div>
+        [span_21](start_span)[span_22](start_span)[span_23](start_span)[span_24](start_span)[span_25](start_span)<div class="source">Source:[span_21](end_span)[span_22](end_span)[span_23](end_span)[span_24](end_span)[span_25](end_span)</div>
+    </div>
+
+    <div class="card p2" data-category="p2">
+        <div class="card-header">
+            <div>
+                <span class="title">Trivariate Regression</span>
+                <span class="subtitle">Module: Regression</span>
+            </div>
+        </div>
+        <div class="badges">
+            <span class="badge b-marks">5 MARKS</span>
+            <span class="badge b-freq">HIGH FREQUENCY</span>
+        </div>
+        <div class="q-text">
+            Given σ1=3, σ2=4, σ3=5 and r12=0.7, r13=0.6, r23=0.4.<br>
+            Determine the regression equation of X1 on X2 and X3 if the variates are measured from means.
+        </div>
+        [span_26](start_span)[span_27](start_span)[span_28](start_span)[span_29](start_span)[span_30](start_span)<div class="source">Source:[span_26](end_span)[span_27](end_span)[span_28](end_span)[span_29](end_span)[span_30](end_span)</div>
+    </div>
+
+    <div class="card p2" data-category="p2">
+        <div class="card-header">
+            <div>
+                <span class="title">Chi-Square Independence</span>
+                <span class="subtitle">Module: Hypothesis Testing</span>
+            </div>
+        </div>
+        <div class="badges">
+            <span class="badge b-marks">5-10 MARKS</span>
+            <span class="badge b-freq">MEDIUM FREQUENCY</span>
+        </div>
+        <div class="q-text">
+            Data: Condition of home vs Condition of child (Clean/Dirty).<br>
+            Use χ2 test at 5% level to find whether the two attributes are independent.
+        </div>
+        [span_31](start_span)[span_32](start_span)[span_33](start_span)[span_34](start_span)[span_35](start_span)<div class="source">Source:[span_31](end_span)[span_32](end_span)[span_33](end_span)[span_34](end_span)[span_35](end_span)</div>
+    </div>
+
+    <div class="card p3" data-category="p3">
+        <div class="card-header">
+            <div>
+                <span class="title">Theory & Definitions</span>
+                <span class="subtitle">Module: Basics</span>
+            </div>
+        </div>
+        <div class="badges">
+            <span class="badge b-marks">5 MARKS</span>
+            <span class="badge b-freq">LOW FREQUENCY</span>
+        </div>
+        <div class="q-text">
+            Write short notes / Define:<br>
+            i) Type I vs Type II Error<br>
+            ii) Null vs Alternative Hypothesis<br>
+            iii) Systematic / Quota / Cluster Sampling
+        </div>
+        [span_36](start_span)[span_37](start_span)[span_38](start_span)[span_39](start_span)<div class="source">Source:[span_36](end_span)[span_37](end_span)[span_38](end_span)[span_39](end_span)</div>
+    </div>
+
+    <div class="card p3" data-category="p3">
+        <div class="card-header">
+            <div>
+                <span class="title">F-Test (Equality of Variances)</span>
+                <span class="subtitle">Module: Hypothesis Testing</span>
+            </div>
+        </div>
+        <div class="badges">
+            <span class="badge b-marks">5 MARKS</span>
+            <span class="badge b-freq">MEDIUM FREQUENCY</span>
+        </div>
+        <div class="q-text">
+            Two samples (sizes 10 and 13) have means 15 and 14, sum of squares 90 and 108.<br>
+            Test equality of sample variances at 5% LOS.
+        </div>
+        [span_40](start_span)[span_41](start_span)[span_42](start_span)<div class="source">Source:[span_40](end_span)[span_41](end_span)[span_42](end_span)</div>
+    </div>
+
+</div>
+
+<script>
+    function filterCards(category) {
+        // Update Buttons
+        const buttons = document.querySelectorAll('button');
+        buttons.forEach(btn => btn.classList.remove('active'));
+        event.target.classList.add('active');
+
+        // Filter Grid
+        const cards = document.querySelectorAll('.card');
+        cards.forEach(card => {
+            if (category === 'all' || card.getAttribute('data-category') === category) {
+                card.style.display = 'block';
+            } else {
+                card.style.display = 'none';
+            }
+        });
+    }
+</script>
+
+</body>
+</html>
